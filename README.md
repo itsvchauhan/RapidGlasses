@@ -15,9 +15,15 @@
 
 A voice explains each step, so the person never has to read instructions. While they follow along, the camera tracks how much their head moves and shows a live heart rate.
 
-<img src="docs/sway.svg" alt="Example traces: a steady head stays near the centre, a swaying head wanders further out." width="100%">
+**Balance.** The camera follows the head while the person holds still. A steady head stays near one spot. A swaying head wanders.
 
-*Example movement, not real patient data.*
+<img src="docs/head-sway.svg" alt="Example: a steady head stays near the centre, a swaying head wanders further out." width="100%">
+
+**Memory.** Five words are read out at the start. At the end, three come back mixed with two new ones, and the person marks which words they heard.
+
+<img src="docs/recall.svg" alt="Example: apple, dog, green, road and seven are played. Later the person marks dog, seven and apple as heard, and chair and blue as not heard." width="100%">
+
+*Example movement and answers, not real patient data.*
 
 ## What works today
 
