@@ -2,35 +2,45 @@
   <img src="docs/banner.svg" alt="Smart glasses track two eyes as they follow a moving dot" width="100%">
 </p>
 
-After a hit to the head, the first minutes usually go unrecorded. RapidGlasses is a prototype that runs a short set of neurological checks on the spot, using a camera and spoken instructions.
+**RapidGlasses checks for warning signs right after a hit to the head.** The first few minutes usually go unrecorded, so this prototype uses a camera and spoken instructions to guide someone through a short check on the spot.
+
+[Hack the 6ix 2026 finalist](https://devpost.com/software/rapidglass), built by a team of three in July 2026. This is my fork of the [original repo](https://github.com/VynavinV/RapidGlasses).
 
 > [!IMPORTANT]
 > This is a prototype, not a medical device. It does not diagnose concussions.
 
-## The check
+## How it works
 
-```mermaid
-flowchart LR
-  A[Hear 5 words] --> B[Balance<br/>20 s]
-  B --> C[Follow the dot<br/>15 s]
-  C --> D[Turn your head,<br/>eyes on the dot<br/>20 s]
-  D --> E[Which words<br/>did you hear?]
-```
+<img src="docs/check.svg" alt="The five steps: listen to five words, hold your balance, follow a dot with your eyes, turn your head, then pick the words you heard." width="100%">
 
-The camera tracks head sway throughout, and a live heart rate shows in the corner.
+A voice explains each step, so the person never has to read instructions. While they follow along, the camera tracks how much their head moves and shows a live heart rate.
+
+<img src="docs/sway.svg" alt="Example traces: a steady head stays near the centre, a swaying head wanders further out." width="100%">
+
+*Example movement, not real patient data.*
 
 ## What works today
 
 | Part | Status |
 | --- | --- |
-| Guided check with spoken instructions | Working |
-| Live head-sway tracking with MediaPipe | Working |
-| Live heart rate with Presage SmartSpectra | Working, shown but not saved |
-| Pupil tracking with OpenCV | Working as a separate tool |
-| Report for clinicians | Layout built |
-| Scoring the tests and feeding the report | Next step |
+| Guided check with a spoken voice | Working |
+| Head movement tracking | Working |
+| Live heart rate | Working, shown on screen but not saved |
+| Pupil tracking | Working as a separate tool |
+| Report for doctors | Layout built |
+| Scoring the check and filling in the report | Next step |
 
-## Run it
+## What I worked on
+
+The report page a doctor would read after the check, and the code that fills it in.
+
+## Built with
+
+Python, Flask, OpenCV and MediaPipe for the camera, Node.js, Presage for heart rate and ElevenLabs for the voice.
+
+<details>
+<summary><b>Run it yourself</b></summary>
+<br>
 
 You need Python 3.9 to 3.12 and a webcam.
 
@@ -42,13 +52,9 @@ pip install -r requirements.txt
 python secondcheck.py
 ```
 
-Leave that running and open `index.html` in your browser. Spoken instructions need an ElevenLabs key and heart rate needs a Presage key. [SETUP.md](SETUP.md) covers both.
+Leave that running and open `index.html` in your browser. Spoken instructions need an ElevenLabs key and heart rate needs a Presage key. [SETUP.md](SETUP.md) covers both. For every file and known issue, see the [technical map](docs/TECHNICAL_MAP.md).
 
-## Built with
-
-Python, Flask, OpenCV, MediaPipe, Node.js, Presage SmartSpectra and ElevenLabs.
-
-For every file, endpoint and known issue, see the [technical map](docs/TECHNICAL_MAP.md).
+</details>
 
 ## Team
 
