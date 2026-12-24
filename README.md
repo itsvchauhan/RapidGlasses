@@ -15,6 +15,21 @@
 
 A voice explains each step, so the person never has to read instructions. While they follow along, the camera tracks how much their head moves and shows a live heart rate.
 
+<table>
+  <tr>
+    <td width="50%" valign="top"><img src="docs/screenshots/screen-intro.png" alt="The start screen for balance, vitals and memory" width="100%"><br><sub>Start</sub></td>
+    <td width="50%" valign="top"><img src="docs/screenshots/screen-balance.png" alt="The balance step with a dot to look at" width="100%"><br><sub>Balance</sub></td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td width="50%" valign="top"><img src="docs/screenshots/screen-pursuit.png" alt="The smooth pursuit step with a moving dot" width="100%"><br><sub>Eye tracking</sub></td>
+    <td width="50%" valign="top"><img src="docs/screenshots/screen-mark.png" alt="The recall check asking which words were heard" width="100%"><br><sub>Word recall</sub></td>
+  </tr>
+</table>
+
+
 **Balance.** The camera follows the head while the person holds still. A steady head stays near one spot. A swaying head wanders.
 
 <img src="docs/animations/head-sway.svg" alt="Example: a steady head stays near the centre, a swaying head wanders further out." width="100%">
@@ -24,6 +39,18 @@ A voice explains each step, so the person never has to read instructions. While 
 <img src="docs/animations/recall.svg" alt="Example: apple, dog, green, road and seven are played. Later the person marks dog, seven and apple as heard, and chair and blue as not heard." width="100%">
 
 *Example movement and answers, not real patient data.*
+
+## The doctor's report
+
+<img src="docs/screenshots/report-summary.png" alt="Assessment report with the screening result, key numbers and a plain-language summary" width="100%">
+
+<details>
+<summary>See the detailed measurements</summary>
+<br>
+<img src="docs/screenshots/report-metrics.png" alt="Pupil, blink, heart rate, balance, eye tracking and recall measurements" width="100%">
+</details>
+
+<sub>The report layout filled with example data, not a real patient.</sub>
 
 ## What works today
 
