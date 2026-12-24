@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/banner.svg" alt="Smart glasses track two eyes as they follow a moving dot" width="100%">
+  <img src="docs/animations/banner.svg" alt="Smart glasses track two eyes as they follow a moving dot" width="100%">
 </p>
 
 **RapidGlasses checks for warning signs right after a hit to the head.** The first few minutes usually go unrecorded, so this prototype uses a camera and spoken instructions to guide someone through a short check on the spot.
@@ -11,17 +11,17 @@
 
 ## How it works
 
-<img src="docs/check.svg" alt="The five steps: listen to five words, hold your balance, follow a dot with your eyes, turn your head, then pick the words you heard." width="100%">
+<img src="docs/animations/check.svg" alt="The five steps: listen to five words, hold your balance, follow a dot with your eyes, turn your head, then pick the words you heard." width="100%">
 
 A voice explains each step, so the person never has to read instructions. While they follow along, the camera tracks how much their head moves and shows a live heart rate.
 
 **Balance.** The camera follows the head while the person holds still. A steady head stays near one spot. A swaying head wanders.
 
-<img src="docs/head-sway.svg" alt="Example: a steady head stays near the centre, a swaying head wanders further out." width="100%">
+<img src="docs/animations/head-sway.svg" alt="Example: a steady head stays near the centre, a swaying head wanders further out." width="100%">
 
 **Memory.** Five words are read out at the start. At the end, three come back mixed with two new ones, and the person marks which words they heard.
 
-<img src="docs/recall.svg" alt="Example: apple, dog, green, road and seven are played. Later the person marks dog, seven and apple as heard, and chair and blue as not heard." width="100%">
+<img src="docs/animations/recall.svg" alt="Example: apple, dog, green, road and seven are played. Later the person marks dog, seven and apple as heard, and chair and blue as not heard." width="100%">
 
 *Example movement and answers, not real patient data.*
 
