@@ -50,7 +50,7 @@ RapidGlasses/
 ├── vitals-server/            Node.js Presage SmartSpectra bridge (heart rate / vitals) — spawned by secondcheck.py, see §4.7
 │   ├── server.js               The whole server: POST /frame ingest → SDK, GET /vitals JSON, port 3002
 │   ├── package.json            Single dependency: @smartspectra/node-sdk (koffi-based FFI binding)
-│   └── node_modules/           npm-installed, gitignored territory — includes per-platform native runtime (~hundreds of MB)
+│   └── node_modules/           npm-installed, not in git — includes per-platform native runtime (~hundreds of MB)
 └── venv/                     Local-only Windows virtualenv — gitignored, do not use, see SETUP.md
 ```
 
@@ -315,7 +315,7 @@ VITALS_FRAME_URL = env VITALS_FRAME_URL, default http://localhost:3002/frame  # 
 
 **Usage:** `python3 calibrate.py [skip_frames]`
 
-**Output artifacts:** `calib_frame.png`, `calib_masks.png` — both currently present at repo root (untracked/gitignored status not verified, worth checking before committing).
+**Output artifacts:** `calib_frame.png`, `calib_masks.png` — both are gitignored.
 
 ---
 
