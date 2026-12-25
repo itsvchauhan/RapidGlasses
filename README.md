@@ -4,7 +4,7 @@
 
 **RapidGlasses checks for warning signs right after a hit to the head.** The first few minutes usually go unrecorded, so this prototype uses a camera and spoken instructions to guide someone through a short check on the spot.
 
-**Top 8 of 120 teams** at [Hack the 6ix 2026](https://devpost.com/software/rapidglass), built by a team of three in July 2026. This is my fork of the [original repo](https://github.com/VynavinV/RapidGlasses).
+**Top 8 of 120 teams** at [Hack the 6ix 2026](https://devpost.com/software/rapidglass), built by a team of three.
 
 > [!IMPORTANT]
 > This is a prototype, not a medical device. It does not diagnose concussions.

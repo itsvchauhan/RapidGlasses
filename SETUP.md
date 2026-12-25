@@ -18,7 +18,7 @@ Linux, and on a second Windows machine it will still have stale paths. Always
 build your own:
 
 ```bash
-git clone https://github.com/VynavinV/RapidGlasses.git
+git clone https://github.com/itsvchauhan/RapidGlasses.git
 cd RapidGlasses
 
 python3 -m venv .venv            # note the dot — keeps it out of the way
